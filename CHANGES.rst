@@ -7,6 +7,12 @@
 Changes
 =======
 
+Version v4.2.10 (released 2026-12-08)
+
+- build: bump min required Python to 3.11
+- fix(version): in rspack_package.json and package.json files
+- feat(version): add tests to ensure same version py/js
+
 Version v4.2.9 (released 2026-11-12)
 
 - feat: exclude react-overridable and eslint-config-invenio in pnpm
